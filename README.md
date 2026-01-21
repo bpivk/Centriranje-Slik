@@ -173,20 +173,6 @@ All dependencies are listed in `requirements.txt`.
 - Object must be clearly visible in the image
 - AVIF format requires additional plugin (`pillow-avif-plugin`)
 
-## 🤝 Prispevki / Contributing
-
-Prispevki so dobrodošli! Prosimo odprite issue ali pull request.
-
-Contributions are welcome! Please open an issue or pull request.
-
-## 📝 Licenca / License
-
-MIT License - see [LICENSE](LICENSE) file for details.
-
-## 👤 Avtor / Author
-
-**Blaž**
-
 ## 📧 Podpora / Support
 
 Če imate vprašanja ali težave:
@@ -202,12 +188,6 @@ If you have questions or issues:
 1. Check [Issues](https://github.com/yourusername/image-position-matcher/issues)
 2. Open a new Issue
 3. Contact the author
-
-## 🙏 Zahvale / Acknowledgments
-
-- Pillow (PIL Fork) za obdelavo slik / for image processing
-- NumPy za matematične operacije / for mathematical operations
-- Python Community
 
 ## 📊 Changelog
 
